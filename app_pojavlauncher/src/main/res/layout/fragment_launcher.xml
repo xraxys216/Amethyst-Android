@@ -10,6 +10,6 @@
 <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_6sdp" android:padding="@dimen/_6sdp" android:gravity="center_vertical" android:background="@drawable/bg_tile">
 <com.kdt.mcgui.mcVersionSpinner android:id="@+id/mc_version_spinner" android:layout_width="0dp" android:layout_weight="3" android:layout_height="@dimen/_44sdp" android:drawableEnd="@drawable/spinner_arrow" app:drawableEndSize="@dimen/_12sdp" app:drawableEndPadding="@dimen/_1sdp" app:drawableStartIntegerScaling="true" app:drawableStartSize="@dimen/_30sdp"/>
 <ImageButton android:id="@+id/edit_profile_button" android:layout_width="@dimen/_44sdp" android:layout_height="@dimen/_44sdp" android:background="?attr/selectableItemBackground" android:src="@drawable/ic_edit_profile"/>
-<com.kdt.mcgui.MineButton android:id="@+id/play_button" android:layout_width="0dp" android:layout_weight="2" android:layout_height="@dimen/_44sdp" android:layout_marginStart="@dimen/_6sdp" android:text="@string/main_play" android:textColor="#000000"/>
+<com.kdt.mcgui.MineButton android:id="@+id/play_button" android:layout_width="0dp" android:layout_weight="2" android:layout_height="@dimen/_44sdp" android:layout_marginStart="@dimen/_6sdp" android:text="@string/main_play" android:textColor="#0F1226"/>
 </LinearLayout>
 </LinearLayout>
